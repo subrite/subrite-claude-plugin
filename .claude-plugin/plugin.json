@@ -1,0 +1,15 @@
+{
+  "name": "subrite",
+  "displayName": "Subrite",
+  "version": "1.0.0",
+  "description": "Ask about and work with your Subrite account: members, subscriptions, invoices, statistics, campaigns and more.",
+  "author": { "name": "Subrite", "url": "https://www.subrite.com" },
+  "homepage": "https://www.subrite.com",
+  "license": "MIT",
+  "keywords": ["subrite", "subscriptions", "members", "billing"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.subrite.com/docs",
+  "supportUrl": "https://www.subrite.com/contact",
+  "privacyPolicyUrl": "https://www.subrite.com/privacy",
+  "termsOfServiceUrl": "https://www.subrite.com/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "subrite": {
+      "type": "http",
+      "url": "https://mcp.subrite.no/mcp"
+    }
+  }
+}
