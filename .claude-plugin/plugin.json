@@ -1,7 +1,7 @@
 {
   "name": "subrite",
   "displayName": "Subrite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask about and work with your Subrite account: members, subscriptions, invoices, statistics, campaigns and more.",
   "author": { "name": "Subrite", "url": "https://www.subrite.com" },
   "homepage": "https://www.subrite.com",
